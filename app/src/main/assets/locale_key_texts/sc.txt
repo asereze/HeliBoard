@@ -1,0 +1,10 @@
+[popup_keys]
+a à á
+e è é ẽ
+i ì í
+o ò ó
+u ù ú
+r ŕ
+
+[extra_keys]
+2: ·
